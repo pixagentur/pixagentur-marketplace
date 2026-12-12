@@ -18,6 +18,9 @@ Eine Kategorie ist automatisch 🔴, wenn eines ihrer "K.O."-Kriterien verletzt 
 - [ ] Interne Verlinkung: wichtige Seiten sind max. 3–4 Klicks von der Startseite entfernt
 - [ ] Kein Duplicate-Content-/Keyword-Kannibalisierungs-Risiko zwischen mehreren eigenen Seiten
       zum gleichen Thema
+- [ ] Seiten, die bei einem Umbau aus der Navigation gefallen sind: vor Weiterleitung oder
+      Umschreiben Rankings (Rank-Tracking/Search Console) und Entsprechung der Abschnitte in der
+      neuen Struktur gemessen (R-CONTENT-031)
 
 ## Kategorie B: Content & E-E-A-T
 
@@ -28,7 +31,9 @@ Eine Kategorie ist automatisch 🔴, wenn eines ihrer "K.O."-Kriterien verletzt 
 - [ ] Aktualität erkennbar (Datum, Aktualisierungshinweis) bei zeitkritischen Themen
 - [ ] Quellenangaben/Belege bei Fakten, Statistiken, Studienbezügen
 - [ ] Title-Tag: enthält Haupt-Keyword, ist einzigartig, ca. 50–60 Zeichen, für Menschen
-      verständlich (kein reines Keyword-Stapeln)
+      verständlich (kein reines Keyword-Stapeln). Bei Conversion- und Funktionsseiten ohne
+      Suchnachfrage (Newsletter, Danke-Seite, Login): Nutzen plus Marke statt Keyword, und
+      geklärt, ob die Seite im Index bleiben soll
 - [ ] Meta-Description: prägnant, klickfördernd, ca. 150–160 Zeichen, spiegelt Seiteninhalt
       wahrheitsgemäß
 - [ ] H1 vorhanden und thematisch stimmig mit Title; benennt sie das Seitenthema so,
@@ -39,12 +44,17 @@ Eine Kategorie ist automatisch 🔴, wenn eines ihrer "K.O."-Kriterien verletzt 
       hinweg (R-HEAD-023)
 - [ ] H-Hierarchie ohne Sprünge – als Barrierefreiheits-Kriterium bewertet, nicht als
       Rankingkriterium (R-HEAD-002)
+- [ ] Service für fremde Produkte: Typen-, Baureihen- und Bestellnummern-Cluster vor dem
+      Leistungsbegriff recherchiert, Gerätenamen in Title, H1 und Tabelle (R-CONTENT-032)
 - [ ] Zielbegriffe passen zum Kundenkreis, nicht nur zur SERP: Intentionsdaten je Begriff
       geprüft, Typen-/Modellbezeichnungen, Pflicht-/Fristenbegriffe und Symptomformulierungen
       gesucht (R-CONTENT-025 bis R-CONTENT-027)
 - [ ] Erklärende Grundlagenabschnitte auf Leistungsseiten begründet – oder in die Form
       gebracht, in der die Zielperson sucht, mit erhaltenem Fachvokabular
       (R-CONTENT-028, R-CONTENT-029)
+- [ ] Zielbegriffe maschinell gegen H1/H2 gelegt: kein Zielbegriff mit Nachfrage ohne
+      Überschrift, jede H2 ohne Zielbegriff einzeln beurteilt (R-HEAD-020, R-HEAD-025)
+- [ ] Zeichenzahlen von Title und Description gezählt, nicht geschätzt
 - [ ] Kein Keyword-Stuffing, keine unnatürliche Wiederholung von Phrasen
 - [ ] Absätze/Struktur für Leser:innen und Featured-Snippet-/KI-Zitierfähigkeit optimiert
       (prägnante Antwort direkt nach Zwischenüberschrift, wo thematisch passend)
@@ -55,7 +65,10 @@ Eine Kategorie ist automatisch 🔴, wenn eines ihrer "K.O."-Kriterien verletzt 
 - [ ] INP ≤ 200 ms
 - [ ] CLS ≤ 0,1
 - [ ] HTTPS durchgängig, keine Mixed-Content-Warnungen
-- [ ] Mobile Darstellung funktional (Viewport, Touch-Ziele, Lesbarkeit ohne Zoom)
+- [ ] Mobile Darstellung funktional (Viewport, Touch-Ziele, Lesbarkeit ohne Zoom);
+      waagerechter Überlauf per `documentElement.scrollWidth` gegen die Viewport-Breite
+      gemessen, nicht am Bildschirmfoto: Chrome headless schneidet unter etwa 500 px ab,
+      statt neu umzubrechen, und erzeugt so scheinbaren Überlauf
 - [ ] Keine aufdringlichen Interstitials/Pop-ups, die Content verdecken
 - [ ] Hauptinhalt visuell klar von Werbung/Nebeninhalt abgegrenzt
 - [ ] Cookie-/Consent-Banner blockiert nicht Rendering oder Crawling wichtiger Inhalte

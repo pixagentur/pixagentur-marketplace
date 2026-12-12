@@ -7,6 +7,54 @@ Alle nennenswerten Änderungen an diesem Skill werden hier dokumentiert. Format 
 Die genauen Regeln, wann welche Stelle der Versionsnummer erhöht wird, stehen in
 `references/20-pflege-und-versionierung.md` (Abschnitt "Skill-Versionierung").
 
+## [1.8.0] – 2026-12-12
+
+### Hinzugefügt
+- **Vorfrage „Ist die Seite überhaupt ein Rankingziel?"** im Abschnitt „Recherche vor dem
+  ersten Text": Conversion- und Funktionsseiten (Newsletter, Danke-Seite, Login) bekommen
+  keine bezahlte Recherche; Title und Description richten sich nach Markensuche,
+  Link-Vorschau und Klickrate, der Verzicht steht als Entscheidung in Schritt 8. Anlass: Für
+  eine Newsletter-Anmeldeseite hätte ein kostenpflichtiger Abruf nichts geändert.
+- **R-CONTENT-032** und Hinweis in der Recherche: Bei Service für fremde Produkte zuerst
+  Typen-, Baureihen- und Bestellnummern abfragen, dann den Leistungsbegriff; Folgen für den
+  Seitenaufbau. Anlass: Der Leistungsbegriff hatte zweimal in Folge null Suchen, die
+  Nachfrage lag auf den Gerätenamen.
+- **R-CONTENT-031** und Abschnitt im Modus Überarbeitung: Fällt eine Seite aus der
+  Navigation, entscheiden Rankings und Entsprechung in der neuen Struktur über Kürzen,
+  Behalten oder Weiterleiten. Anlass: Eine vermeintlich überholte Sammelseite war das
+  einzige rankende Dokument mehrerer Typenbegriffe.
+- **Keywords zwischen Werkzeugen übernehmen** (Schritt 1): gesendete Anzahl gegen `added`
+  halten, Differenz auflisten. Anlass: Umlaut-Varianten fielen beim Import still als
+  Dubletten weg (198 statt 200).
+- `references/03-audit-checkliste.md`: Prüfpunkte zu R-CONTENT-031 (Kategorie A),
+  Title bei Funktionsseiten und R-CONTENT-032 (Kategorie B).
+
+## [1.7.0] – 2026-11-26
+
+### Hinzugefügt
+- **Abschnitt „Recherche vor dem ersten Text"** in `SKILL.md` für Neuerstellung und
+  Überarbeitung: Keyword-Abfrage mit dem Vorschlagsmodus zuerst und dem kürzesten
+  Kernbegriff (Ideenmodus nur zur Erweiterung, Firmenname plus Gattungswort aussortieren,
+  Schreibvarianten nie addieren); Sichtung der Suchergebnisse im Browser mit Standort und
+  Datum, ein zusammenfassendes Websuche-Werkzeug zählt nicht; Top-10-Tabelle je Zielbegriff
+  (Art der Ergebnisseite, Wettbewerber, Überschriftenmuster, Wortzahl), ohne die die
+  Recherche nicht erledigt ist. Anlass: Texte waren auf Volumen ausgerichtet, ohne die
+  rankenden Seiten anzusehen; die Ergebnisseiten hätten die Gliederung verändert.
+- **Werkzeugdaten gegen den Auftrag abgleichen** (Schritt 1): Projektsummen sind kein
+  Befund, wenn das Werkzeugprojekt um eine Größenordnung größer ist als der beauftragte
+  Bereich; Ebene je Befund, Einzelanalyse je Seite, Links und Seitengewicht am gerenderten
+  HTML nachzählen.
+- **Bestandsaufnahme je Abschnitt** im Modus Überarbeitung, mit Tabelle bleibt / neu /
+  gestrichen samt Grund und Gegenzählung nach dem Bau. Anlass: Überarbeitete Vorlagen
+  hatten Bilder, Tabellen und ein Formular der Live-Seiten verloren.
+- **Zeichenzahlen maschinell zählen** (Schritt 5), mit Zeile „gezählt mit …"; geschätzte
+  Längen lagen durchweg zu hoch.
+- **Überschriften gegen Zielbegriffe legen** vor der Übergabe (Schritt 5), als Prüfliste
+  im Rahmen von R-HEAD-020/022/025.
+- `references/03-audit-checkliste.md`: Prüfpunkte zu Überschriften-Abgleich und
+  Zeichenzählung (Kategorie B), Überlauf per `scrollWidth` statt Bildschirmfoto
+  (Kategorie C).
+
 ## [1.6.0] – 2026-10-30
 
 ### Hinzugefügt

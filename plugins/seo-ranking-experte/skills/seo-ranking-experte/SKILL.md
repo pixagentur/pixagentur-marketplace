@@ -1,12 +1,12 @@
 ---
 name: seo-ranking-experte
-version: 1.6.0
+version: 1.8.0
 description: Agiert wie eine erfahrene SEO-Agentur, der eine einzelne URL oder eine ganze Website übergeben wird, um deren Google-Ranking nachhaltig zu verbessern. Drei Modi: Audit, Neuerstellung eines Textes, Überarbeitung einer Live-Seite mit direkter Umsetzung. Im Audit: kompakte SEO-Analyse (technisches SEO, Content-Qualität, E-E-A-T, Core Web Vitals, Structured Data, KI-Suche/GEO), Gesamt-Score (0-1.000 Punkte, z.B. "837 von 1.000") mit Diagramm, priorisierte Handlungsempfehlungen, fertige Text-Ersetzungsvorschläge im Originalstil der Seite und automatisch ein speicherbarer PDF-Report. Nutze diesen Skill immer, wenn Nutzer:innen eine Website oder URL SEO-technisch analysieren, das Google-Ranking verbessern, einen SEO-Audit erstellen, eine bestehende Seite überarbeiten, Content für Suchmaschinen optimieren oder SEO-Texte schreiben/umschreiben möchten – auch bei indirekten Formulierungen wie "warum rankt meine Seite nicht", "Website für Google verbessern", "Text SEO-fit machen" oder "Content-Audit".
 ---
 
 # SEO Ranking Experte
 
-**Skill-Version: 1.6.0** – Änderungshistorie siehe `CHANGELOG.md`. Versionierungsregeln (wann
+**Skill-Version: 1.8.0** – Änderungshistorie siehe `CHANGELOG.md`. Versionierungsregeln (wann
 Major/Minor/Patch erhöht wird) stehen in `references/20-pflege-und-versionierung.md`.
 
 Dieser Skill lässt Claude wie eine renommierte SEO-Agentur arbeiten, der eine URL oder Website
@@ -79,7 +79,8 @@ ausdrücklich gefragt, bevor Beispiele, Bilder oder Texte entstehen.
 
 Steht die Seite noch nicht, gibt es nichts zu messen. Der Ablauf ändert sich so:
 
-- **Schritt 1 entfällt.** An seine Stelle tritt die Recherche: Suchergebnisse zu den
+- **Schritt 1 entfällt.** An seine Stelle tritt die Recherche (Ablauf siehe „Recherche
+  vor dem ersten Text" unten): Suchergebnisse zu den
   Themenfeldern ansehen, die Formulierungen der rankenden Seiten und der verwandten
   Suchanfragen auswerten, daraus die Phrasenliste bilden. Ohne angebundenes
   Keyword-Tool gibt es keine Suchvolumina – das wird als Lücke benannt, nicht
@@ -115,7 +116,25 @@ Ablauf:
   oben), nicht abfragen, was die Seite und ihre Schwesterseiten schon beantworten.
 - **Schritt 1 und 2 wie im Audit**, einschließlich der getrennten Prüfung des
   Antwortkopfes und einschließlich **Schritt 2a**, bevor Abschnitte umgestellt, ergänzt
-  oder gestrichen werden.
+  oder gestrichen werden. Dazu die „Recherche vor dem ersten Text" (unten), ebenfalls vor
+  Schritt 2a.
+- **Bestandsaufnahme je Abschnitt, bevor ein Satz neu geschrieben wird.** Jede Live-Seite
+  gerendert laden und je oberstem Abschnitt erfassen: Überschriften, vollständiger Text
+  (auch aufgeklappte Akkordeons und per Skript nachgeladene Tabellen, die im Roh-HTML
+  fehlen), Bilder einschließlich Hintergrundbilder, Tabellen, Formulare, Knöpfe mit Ziel.
+  Daraus je Seite eine Tabelle: Abschnitt live → bleibt / neu geschrieben / gestrichen,
+  jeweils mit Grund; gestrichen ohne Grund gibt es nicht. Nach dem Bau gegenzählen:
+  Bilder, Tabellen, Formulare und die Kernbegriffe der Live-Seite je Seite, nicht nur die
+  Überschriften. Wer nur Gestaltung und Keywords erfasst, baut den Aufbau neu und merkt
+  nicht, was dabei wegfällt.
+- **Seite fällt aus der Navigation** (Menüumbau, neue Themenseiten): Bevor über Footer-Link,
+  Umschreiben oder Weiterleitung entschieden wird, zwei Messungen nach R-CONTENT-031. Erstens,
+  ob und worauf die Seite rankt, aus Rank-Tracking oder Search Console (nicht aus der
+  Suchvolumen-Recherche, Typenbegriffe haben oft Volumen 0 und bringen trotzdem Aufträge).
+  Zweitens, welche ihrer Abschnitte in der neuen Struktur eine tiefere Entsprechung haben.
+  Daraus folgt je Abschnitt: kürzen und verlinken, behalten oder auslagern, und nur wenn nichts
+  rankt und alles doppelt steht, weiterleiten. Ein Footer-Link hält die Seite erreichbar, löst
+  aber keine Doppelung.
 - **Schritt 3 und 4** schrumpfen auf eine kurze Liste der Befunde, die nicht im Text
   liegen und deshalb nicht mit umgesetzt werden (Technik, Ladezeit, fehlende Seiten), als
   offene Punkte für den Abschluss.
@@ -129,6 +148,50 @@ Ablauf:
 - **Schritt 8 bleibt**, mit allen aus dem Bestand abgeleiteten Annahmen.
 - Faktenregel unverändert: Preise, Leistungen, Systeme und Kennzahlen nur aus den eigenen
   Seiten des Kunden (Preisseite, AGB, Leistungsseiten) übernehmen, nie ergänzen.
+
+### Recherche vor dem ersten Text (Neuerstellung und Überarbeitung)
+
+Läuft vor Schritt 2a und vor jedem neu geschriebenen Satz. Begriffe allein sind die halbe
+Recherche; die andere Hälfte ist, wer für diese Begriffe rankt.
+
+**Vorfrage: Ist die Seite überhaupt ein Rankingziel?** Neben Rankingseiten und Rechtstexten
+gibt es eine dritte Art: Conversion- und Funktionsseiten (Newsletter-Anmeldung, Danke- und
+Bestätigungsseite, Zielseite eines Formulars, Login). Sie sind indexierbar und haben einen
+echten Zweck, aber auf ihren Begriffen liegt keine Nachfrage, die man gewinnen könnte. Für sie
+wird keine Recherche gekauft. Title und Description richten sich dann nach dem, wofür sie
+tatsächlich gelesen werden: Markensuche, Vorschau beim Teilen des Links (Messenger, Social,
+interne Verteiler) und Klickrate in der Search Console. Der Title trägt deshalb Nutzen und
+Marke, kein Keyword. Dazu klären, ob die Seite überhaupt im Index bleiben soll. Dass nicht
+recherchiert wurde, steht als Entscheidung mit Grund in Schritt 8, nicht als verschwiegene
+Lücke.
+
+1. **Keyword-Abfrage im angebundenen Werkzeug** (bei pix-seo `research_keywords`).
+   Vorschlagsmodus zuerst (`mode=suggestions`), je Thema mit dem kürzesten Kernbegriff.
+   Den Ideenmodus (`ideas`, dort die Voreinstellung) nur zur Erweiterung, wenn die
+   Vorschläge wenig liefern: Bei Nischenbegriffen besteht er überwiegend aus Fremdthemen,
+   zum selben Preis je Abruf. Firmenname plus Gattungswort („<firma> drehteile") ist
+   navigational, trägt hohe Volumina und gehört vor der Keyword-Karte aussortiert.
+   Schreibvarianten nie addieren; das Werkzeug liefert sie teils zusammengelegt mit
+   identischem Volumen.
+   **Service für fremde Produkte** (Reparatur, Wartung, Ersatzteile für Geräte anderer
+   Hersteller): zuerst die Typen-, Baureihen- und Bestellnummern des Herstellers abfragen,
+   erst danach den Leistungsbegriff. Der Leistungsbegriff („<gerät> reparatur") hat dort oft
+   null Suchen, die Nachfrage liegt auf den Gerätenamen. Was daraus für den Seitenaufbau
+   folgt, steht in R-CONTENT-032.
+2. **Suchergebnisse im Browser sichten**, je Zielbegriff
+   `google.<tld>/search?q=<begriff>&hl=de&gl=de&pws=0`, den Text der Ergebnisseite
+   auslesen, Standort und Datum der Sichtung als Einschränkung mitschreiben. Ein
+   Websuche-Werkzeug, das Ergebnisse zusammenfasst, gilt nicht als Sichtung: Es beantwortet
+   eine Frage zum Thema, zeigt aber weder Reihenfolge noch Kartenblock, Shopping oder
+   Plattformen.
+3. **Top 10 je Zielbegriff als Tabelle festhalten**: Art der Ergebnisseite (Hersteller,
+   Dienstleister, Erklärseite, Marktplatz oder Plattform, Verzeichnis), direkte
+   Wettbewerber, deren Überschriftenmuster und Wortzahl. Quelle ist das vorhandene
+   Werkzeug, sofern es die Top 10 liefert (pix-seo oder ein anderes angebundenes, z. B.
+   Seobility), sonst die Sichtung aus Punkt 2. Erst aus dieser Tabelle wird entschieden,
+   ob die Seite erklärt, verkauft oder beides; das Ergebnis geht in Schritt 2a ein.
+   **Ohne diese Tabelle gilt die Recherche als nicht erledigt**, auch wenn Suchvolumina
+   vorliegen.
 
 ### Schritt 1 – Material sammeln
 
@@ -150,6 +213,30 @@ Ablauf:
     (im von `web_fetch` gelieferten Content erkennbar, sofern nicht rein JS-gerendert).
 - Bei ganzen Websites: 5–10 repräsentative Seiten auswählen (Startseite, wichtigste
   Kategorie-/Produktseiten, 1–2 Ratgeber-/Blogartikel), nicht jede einzelne URL crawlen.
+- **Werkzeugdaten gegen den Auftrag abgleichen, bevor in Schritt 3 ein Befund entsteht.**
+  SEO-Werkzeuge erheben je Projekt, meist über die ganze Domain; der Auftrag gilt oft nur
+  einem Bereich.
+  - Zahl der gecrawlten Seiten gegen die Zahl der beauftragten Seiten halten. Weichen sie
+    um etwa eine Größenordnung oder mehr ab (typisch: ein Shop mit Tausenden Produktseiten
+    im selben Projekt), sind Projektsummen kein Befund über den Auftrag, auch nicht
+    anteilig: Der übrige Bereich bringt eigene Fehlerklassen mit, und die Befunde des
+    geprüften Bereichs gehen in der Summe unter.
+  - Je Befund die Ebene mitschreiben: am geprüften Dokument gemessen, oder aus der
+    Projektübersicht übernommen. Projektzahlen stehen im Bericht nur als Umfeld und
+    ausdrücklich so bezeichnet.
+  - Für jede beauftragte Seite die Einzelanalyse ziehen (Seitenanalyse, eingehende interne
+    Links, Rankings je URL), statt Projektlisten nach URLs zu filtern.
+  - Linkzahl und Seitengewicht am gerenderten HTML selbst nachzählen und dabei
+    Inhaltslinks von Navigationslinks trennen. Diese Trennung leistet keine
+    Werkzeugübersicht, und ein Menü mit Hunderten Links je Seite ist oft der eigentliche
+    Befund.
+- **Keywords zwischen Werkzeugen übernehmen** (Rank-Tracking oder Listen aus einem anderen
+  Tool, bei pix-seo `track_keywords`, `add_keywords_to_list`): die gesendete Anzahl gegen
+  `added` bzw. den neuen Bestand halten und jede Differenz mit den betroffenen Begriffen
+  auflisten. Die Antwort meldet weggefallene Begriffe nicht als Fehler, nur die Zahl verrät
+  sie. Typischer Grund im Deutschen: Eine Dublettenprüfung mit sprachabhängiger Sortierung
+  behandelt Umlaut-Varianten als gleich, und von „lagerschaden" und „lagerschäden" bleibt
+  einer übrig. Die fehlenden Begriffe dem Nutzer nennen, nicht stillschweigend hinnehmen.
 - Nichts über Tool-Zugriff Hinausgehendes (z. B. Backlink-Profile, echte Rankingpositionen,
   Google-Search-Console-Daten) behaupten – dafür klar sagen, dass dies nur mit angebundenen
   Tools (Search Console, GA4, Sistrix, Ahrefs …) möglich wäre, falls kein Connector verfügbar ist.
@@ -255,6 +342,23 @@ erfahrenen menschlichen Fachautor geschrieben lesen (Variation im Satzbau, echte
 Erfahrungswerte, keine generischen KI-Textmuster). Diese Regeln richten sich an
 Leser:innen. Sie sind kein Nachweis, dass ein KI-Detektor den Text als menschlich einstuft,
 und werden auch nicht so verkauft (siehe dort, Abschnitt „Was die Stilregeln leisten").
+
+**Zeichenzahlen werden gezählt, nie geschätzt.** Jede Längenangabe zu Title und
+Description entsteht maschinell: Vorschläge in einer Liste sammeln, in einem Durchgang
+zählen (z. B. `len()` in Python je Zeile), erst danach die Tabelle schreiben. Unter die
+Tabelle gehört die Zeile „gezählt mit …". Läuft kein Skript, lieber keine Zahl als eine
+geschätzte: Eine fehlende Zahl lädt zum Nachzählen ein, eine falsche verhindert es.
+Geschätzte Längen lagen nachgemessen durchweg zu hoch. Gilt genauso für das
+Vorher/Nachher-Protokoll im Modus Überarbeitung.
+
+**Überschriften gegen die Zielbegriffe legen, vor der Übergabe** (Neuerstellung und
+Überarbeitung). Je Seite maschinell zwei Listen ausgeben: jede H2 ohne Begriff aus der
+Zielliste, und jeden Zielbegriff, der in keiner H1/H2 vorkommt. Die erste Liste ist eine
+Prüfliste, keine Mängelliste: Eine H2, die ihr Thema benennt, bleibt auch ohne
+Zielbegriff (R-HEAD-020, R-HEAD-022); eine Floskel, besonders die erste H2 unter der H1,
+wird umformuliert. Ein Zielbegriff mit nennenswerter Nachfrage ohne jede Überschrift ist
+dagegen fast immer ein Befund (R-HEAD-025). Die Listen liegen vor der Übergabe vor, nicht
+erst nach einer Rückmeldung.
 
 ### Schritt 6 – Score berechnen
 

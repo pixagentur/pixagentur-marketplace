@@ -104,6 +104,17 @@ Störungsformulierungen** (Gegenstück zu R-HEAD-025 auf Überschriftenebene).
 *Begründung: Diese Begriffe liegen neben dem Oberbegriff, zeigen aber höhere Kaufabsicht und oft
 deutlich höhere Klickpreise – ein Hinweis darauf, dass dort tatsächlich eingekauft wird.*
 
+**R-CONTENT-032 | aktiv | Hoch**
+Bei Service für fremde Produkte (Reparatur, Wartung, Ersatzteile für Geräte anderer Hersteller)
+beginnt die Recherche beim Typen-, Baureihen- und Bestellnummern-Cluster des Herstellers, nicht
+beim Leistungsbegriff. Liegt die Nachfrage dort, folgt der Aufbau daraus: Typenliste weit oben,
+Gerätenamen in Title, H1 und Tabelle, Präfixe der Bestellnummern im Text, Störungsformulierungen
+(z. B. „startet nicht") als eigener Abschnitt. Ergänzt R-CONTENT-027, das den
+Cluster nennt, um die Reihenfolge der Recherche und die Folgen für die Seite.
+*Begründung: Wer ein fremdes Produkt betreut, wird über dessen Namen gefunden, nicht über den
+Namen der eigenen Leistung. Der Leistungsbegriff hatte in der Praxis wiederholt null Suchen,
+während einzelne Typenbezeichnungen mehrere hundert im Monat trugen.*
+
 **R-CONTENT-028 | aktiv | Mittel**
 Ein erklärender Grundlagenabschnitt kommt auf eine Leistungsseite nur mit Begründung: Entweder
 braucht der Kundenkreis ihn wirklich, oder er stützt eine Kaufentscheidung. Sonst wird dasselbe
@@ -128,6 +139,19 @@ identifizieren und je nach Fall aktualisieren, konsolidieren, redirecten oder en
 endlos neue Seiten anzuhäufen.
 *Begründung: Reine Content-Masse ohne Pflege verwässert Qualität und thematische Klarheit der
 gesamten Domain.*
+
+**R-CONTENT-031 | aktiv | Hoch**
+Fällt eine Bestandsseite bei einem Umbau aus der Navigation, entscheiden zwei Messungen, was mit
+ihr geschieht, nicht ihre Rolle im alten Menü: (1) ob und auf welchen Begriffen sie rankt, aus
+Rank-Tracking oder Search Console, nicht aus Suchvolumen-Daten; (2) welche ihrer Abschnitte in
+der neuen Struktur eine tiefere Entsprechung haben. Daraus drei Fälle: Entsprechung vorhanden,
+dann den Abschnitt auf einen Anreißer kürzen und auf die tiefere Seite verlinken; keine
+Entsprechung, dann bleibt der Abschnitt oder wird eine eigene Seite; nichts rankt und alles steht
+doppelt, dann weiterleiten. Ein Footer-Link allein hält die Seite nur erreichbar und löst den
+Doppelungsfall nicht. Konkretisiert R-CONTENT-030 für diesen Anlass.
+*Begründung: Eine scheinbar überholte Sammelseite war das einzige rankende Dokument zu mehreren
+Typenbegriffen und deckte eine Gerätegruppe ab, die keine neue Seite mehr enthielt. Stilllegen
+oder Weiterleiten hätte beides entfernt.*
 
 ## KI-generierter Content
 
